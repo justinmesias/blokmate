@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'">
+<title>BlokMate</title>
+<meta name="description" content="Plan which classes fit in which rooms, and see how many classes each time can hold.">
+<meta name="theme-color" content="#171C4F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BlokMate">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css?v=1.0.0">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header id="bar"><div class="in"><div class="brand"><img src="icon.svg" alt="" width="30" height="30"><b>BlokMate</b></div><button type="button" id="sembtn" data-a="semmenu" aria-label="Change semester"><span id="semname"></span></button></div><nav id="nav" aria-label="Main"></nav></header>
+<main id="main" tabindex="-1"><noscript>Please turn on JavaScript to use BlokMate.</noscript></main>
+<footer id="foot">More at <a href="https://justinmesias.com" target="_blank" rel="noopener">justinmesias.com</a><br>© 2026 John Justin C. Mesias. All rights reserved.</footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="print" aria-hidden="true"></div>
+<script src="fflate.js?v=1.0.0" defer></script>
+<script src="core.js?v=1.0.0" defer></script>
+<script src="sheet.js?v=1.0.0" defer></script>
+<script src="app.js?v=1.0.0" defer></script>
+</body>
+</html>
